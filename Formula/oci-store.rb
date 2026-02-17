@@ -1,8 +1,8 @@
 class OciStore < Formula
   desc "Multi-backend Docker image storage CLI tool"
   homepage "https://github.com/nbctools/oci-store"
-  url "https://github.com/nbctools/oci-store/releases/download/v1.0.1-test/source.tar.gz"
-  sha256 "b6e7b143446e6d66959022f90c29262de2703afc0198e636120fe8b80147770d"
+  url "https://github.com/nbctools/oci-store/releases/download/v1.0.0/source.tar.gz"
+  sha256 "ef5c513ea6c04d7d82f4adc984659bf5373561b3a48a742905afcae8cd93e65f"
   license "MIT"
 
   depends_on "go" => :build
